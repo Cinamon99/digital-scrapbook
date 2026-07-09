@@ -1,6 +1,7 @@
 # 电子手帐 (Digital Scrapbook)
 
 > ⚠️**非常非常不推荐使用！！最近懒得修改了**
+>
 > **简陋版 / Rough Version** — 目前 UI 设计尚未打磨，功能实现为主，界面美观度待优化。
 > This is an early-stage version. The UI has NOT been polished. Functionality first, aesthetics later.
 
